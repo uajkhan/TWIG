@@ -6,31 +6,45 @@ export default function PartnerGrid({ partners }) {
 
   return (
     <div className={styles.partnersGrid}>
-      {partners.map(({ slug, label, height }) => (
-        <div key={slug} className={styles.partner}>
-          <picture>
-            <source
-              type="image/avif"
-              srcSet={`/optimized/partners/${slug}/${slug}-80.avif 80w, /optimized/partners/${slug}/${slug}-160.avif 160w, /optimized/partners/${slug}/${slug}-320.avif 320w`}
-            />
-            <source
-              type="image/webp"
-              srcSet={`/optimized/partners/${slug}/${slug}-80.webp 80w, /optimized/partners/${slug}/${slug}-160.webp 160w, /optimized/partners/${slug}/${slug}-320.webp 320w`}
-            />
-            <img
-              src={`/optimized/partners/${slug}/${slug}-80.png`}
-              srcSet={`/optimized/partners/${slug}/${slug}-80.png 80w, /optimized/partners/${slug}/${slug}-160.png 160w, /optimized/partners/${slug}/${slug}-320.png 320w`}
-              sizes="(max-width: 480px) 120px, 160px"
-              alt={`${label} logo`}
-              style={height ? { height: `${height}px`, width: 'auto' } : undefined}
-              width={!height ? "160" : undefined}
-              height={!height ? "48" : undefined}
-              loading="lazy"
-              decoding="async"
-            />
-          </picture>
-        </div>
-      ))}
+      {partners.map(({ slug, label, height }) => {
+        const isStrapUrl = slug && (slug.startsWith('http') || slug.startsWith('/uploads'));
+
+        return (
+          <div key={slug || label} className={styles.partner}>
+            {isStrapUrl ? (
+              <img
+                src={slug}
+                alt={`${label} logo`}
+                style={height ? { height: `${height}px`, width: 'auto' } : { maxHeight: '60px', width: 'auto' }}
+                loading="lazy"
+                decoding="async"
+              />
+            ) : (
+              <picture>
+                <source
+                  type="image/avif"
+                  srcSet={`/optimized/partners/${slug}/${slug}-80.avif 80w, /optimized/partners/${slug}/${slug}-160.avif 160w, /optimized/partners/${slug}/${slug}-320.avif 320w`}
+                />
+                <source
+                  type="image/webp"
+                  srcSet={`/optimized/partners/${slug}/${slug}-80.webp 80w, /optimized/partners/${slug}/${slug}-160.webp 160w, /optimized/partners/${slug}/${slug}-320.webp 320w`}
+                />
+                <img
+                  src={`/optimized/partners/${slug}/${slug}-80.png`}
+                  srcSet={`/optimized/partners/${slug}/${slug}-80.png 80w, /optimized/partners/${slug}/${slug}-160.png 160w, /optimized/partners/${slug}/${slug}-320.png 320w`}
+                  sizes="(max-width: 480px) 120px, 160px"
+                  alt={`${label} logo`}
+                  style={height ? { height: `${height}px`, width: 'auto' } : undefined}
+                  width={!height ? '160' : undefined}
+                  height={!height ? '48' : undefined}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            )}
+          </div>
+        );
+      })}
     </div>
   );
 }

@@ -86,7 +86,7 @@ export default function Events() {
                         alt={getPreviewAlt(e)}
                         className={styles.preview}
                         sizes="(max-width: 600px) 100vw, 480px"
-                        style={{ width: '100%', height: '180px' }}
+                        style={{ width: '100%' }}
                       />
                     </div>
                     <div className={styles.cardContent}>

@@ -80,7 +80,7 @@ export default function Navbar() {
               height="54"
               loading="eager"
               decoding="async"
-              fetchpriority="high"
+              fetchPriority="high"
             />
           </picture>
         </NavLink>

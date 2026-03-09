@@ -17,15 +17,27 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-s);
-  margin-bottom: var(--space-l);
+  gap: var(--space-m);
+  margin: var(--space-l) auto;
+  max-width: 1000px;
+}
+
+/* Container for the picture and img to ensure corner rounding works */
+.imageContainer {
+  display: inline-flex;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  line-height: 0;                /* Remove whitespace below images */
 }
 
 .carousel img {
+  display: block;
   max-width: 100%;
-  max-height: 400px;
-  border-radius: 8px;
-  box-shadow: var(--card-shadow);
+  max-height: 500px;             /* Cap height, but don't force it */
+  width: auto;
+  height: auto;
+  object-fit: scale-down;        /* Never upscale */
 }
 
 .nav {

@@ -5,13 +5,13 @@ import Banner from '../../components/Banner/Banner';
 import OptimizedPicture from '../../components/OptimizedPicture/OptimizedPicture';
 import staticEvents from '../../data/events.json';
 import { getEvent } from '../../services/api';
-import { normalizeOne } from '../../utils/strapi';
+import { normalizeOne, getFileUrl } from '../../utils/strapi';
 import styles from './EventDetail.module.css';
 
 const toAssetPath = (file) => `assets/events/${file}`;
 
 function getImageSrc(img) {
-  if (typeof img === 'object' && img?.url) return img.url;
+  if (typeof img === 'object' && img?.url) return getFileUrl(img.url);
   const file = typeof img === 'string' ? img.split('/').pop() : img;
   return toAssetPath(file);
 }
@@ -92,12 +92,13 @@ export default function EventDetail() {
 
           <div className={styles.carousel}>
             <button type="button" onClick={prev} className={styles.nav} aria-label="Previous image">&larr;</button>
-            <OptimizedPicture
-              src={imgSrc}
-              alt={`${event.title} slide ${idx + 1}`}
-              sizes="(max-width: 768px) 100vw, 720px"
-              style={{ width: '100%', height: 'auto' }}
-            />
+            <div className={styles.imageContainer}>
+              <OptimizedPicture
+                src={imgSrc}
+                alt={`${event.title} slide ${idx + 1}`}
+                sizes="(max-width: 768px) 100vw, 720px"
+              />
+            </div>
             <button type="button" onClick={next} className={styles.nav} aria-label="Next image">&rarr;</button>
           </div>
 

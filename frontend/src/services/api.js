@@ -22,7 +22,7 @@ const api = axios.create({
  */
 export async function getEvents() {
   const { data } = await api.get('/api/events', {
-    params: { publicationState: 'live', sort: 'date:desc' },
+    params: { publicationState: 'live', sort: 'date:desc', populate: '*' },
   });
   return data.data || data;
 }
@@ -32,7 +32,7 @@ export async function getEvents() {
  */
 export async function getEvent(documentId) {
   const { data } = await api.get(`/api/events/${documentId}`, {
-    params: { publicationState: 'live' },
+    params: { publicationState: 'live', populate: '*' },
   });
   return data.data || data;
 }
@@ -42,7 +42,7 @@ export async function getEvent(documentId) {
  */
 export async function getBoardMembers() {
   const { data } = await api.get('/api/board-members', {
-    params: { publicationState: 'live', sort: 'order:asc' },
+    params: { publicationState: 'live', sort: 'order:asc', populate: '*' },
   });
   return data.data || data;
 }
@@ -73,7 +73,7 @@ export async function getPageBySlug(slug) {
  */
 export async function getPartners() {
   const { data } = await api.get('/api/partners', {
-    params: { publicationState: 'live', sort: 'order:asc' },
+    params: { publicationState: 'live', sort: 'order:asc', populate: '*' },
   });
   return data.data || data;
 }

@@ -26,9 +26,9 @@ export function getFileUrl(url) {
 
   const strapiUrl =
     typeof process.env.REACT_APP_STRAPI_URL !== 'undefined' &&
-    process.env.REACT_APP_STRAPI_URL !== ''
+      process.env.REACT_APP_STRAPI_URL !== ''
       ? process.env.REACT_APP_STRAPI_URL.replace(/\/$/, '')
-      : 'http://localhost:1337'; // Fallback
+      : 'http://192.168.100.116:1337'; // Fallback
 
   return `${strapiUrl}${url.startsWith('/') ? '' : '/'}${url}`;
 }
