@@ -1,57 +1,45 @@
 :root {
-  /* ── Core Palette (High-Fidelity) ── */
-  --color-ebb:            #E9E1E0; /* Light background beige */
-  --color-java:           #0b8172; /* Saturated Emerald/Teal from live site */
-  --color-java-dark:      #214f47; /* Dark Forest Teal for text */
-  --color-froly:          #F47393; /* Pink accent */
-  --color-gold:           #C59D5F; /* Gold/Mustard accent */
+  /* Palette */
+  --color-java:           #8fd6de;
+  --color-java-dark:      #0A4D4E;
+  --color-froly:          #f47393;
+  --color-button-green:   #0b8172;
+  --color-java-porcelain: #f7f4ef;
+  --color-ebb:            #E9E1E0;
+  --color-deepBlush:      #9DECB4; 
+  --color-pictonBlue:     #FFDDC9; 
   
-  /* ── UI Tones ── */
-  --color-porcelain:      #E8F0F2; 
-  --color-satin:           #F2F2F2; 
-  --color-surface:        #FFFFFF; 
+  /* Spacing */
+  --space-xs:             0.5rem;
+  --space-s:              1rem;
+  --space-m:              1.5rem;
+  --space-l:              3rem;
+  --space-xl:             5rem;
   
-  /* ── Semantic Mapping ── */
-  --color-primary:        var(--color-java);
-  --color-secondary:      var(--color-froly);
-  --color-accent:         var(--color-gold);
-  --color-text:           var(--color-java-dark);
-  --color-text-light:     #4a635f;
-
-  /* ── Spacing ── */
-  --space-xs: 0.5rem;
-  --space-s:  1rem;
-  --space-m:  1.5rem;
-  --space-l:  3rem;
-  --space-xl: 5rem;
-
-  /* ── Container ── */
   --container-max:     1200px;
-  --container-padding: 1.5rem;
+  --container-padding: var(--space-s);
 
-  /* ── Shadows ── */
-  --card-shadow:       0 2px 12px rgba(0,0,0,0.06);
-  --card-shadow-hover: 0 8px 24px rgba(0,0,0,0.1);
+  /* Shadows */
+  --card-shadow:          0 2px 6px rgba(0,0,0,0.1);
+  --card-shadow-hover:    0 4px 12px rgba(0,0,0,0.15);
 
-  /* ── Typography (Serif for headings) ── */
+  /* Fonts */
+  --font-sans: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family:        'Segoe UI', sans-serif;
   --font-serif: 'Georgia', 'Times New Roman', serif;
-  --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
-  --font-family: 'Inter', sans-serif;
-  --body-line-height: 1.7; /* Slightly more breathable like live site */
+  --heading-line-height:1.2;
+  --body-line-height:   1.6;
 
-  /* ── Assets ── */
+  --transition-fast:      0.25s ease;
+
+
   --banner-pattern: url('../assets/banner-bg5.jpg');
   --partners-pattern: url('../assets/banner-bg2.jpg');
 
-  /* ── Overlays ── */
+  /* overlays */
   --fade-alpha: 0.75;
-  --overlay-light: rgba(255, 255, 255, 0.85);
-  
-  /* ── Buttons ── */
-  --btn-bg: var(--color-java); 
+  --btn-bg: var(--color-button-green);
   --btn-hover-bg: var(--color-java-dark);
-  --btn-text: #FFFFFF;
+  --btn-text: var(--color-java-porcelain);
   --btn-hover-text: #FFFFFF;
-  
-  --transition-fast: 0.3s ease;
 }

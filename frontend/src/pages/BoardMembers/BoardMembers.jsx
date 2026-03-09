@@ -77,8 +77,8 @@ export default function BoardMembers() {
                       <div className={styles.photoPlaceholder} aria-hidden="true" />
                     )}
                   </div>
-                  <h3 className={styles.name}>{member.name}</h3>
                   <p className={styles.role}>{member.role}</p>
+                  <h3 className={styles.name}>{member.name}</h3>
                   <p className={styles.bio}>{member.bio}</p>
                 </article>
               );

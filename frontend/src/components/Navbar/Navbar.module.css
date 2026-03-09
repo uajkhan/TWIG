@@ -37,8 +37,9 @@
 
 /* ── Logo styling ── */
 .logo img {
-  height: calc(40px + 0.8rem);
-  transition: transform 0.3s ease-in-out;
+  height: 54px;
+  width: auto;
+  transition: height 0.3s ease-in-out;
 }
 
 /* ── Desktop nav menu ── */
@@ -128,8 +129,7 @@ nav {
     justify-content: center;
   }
   .header.atTop .logo img {
-    transform: scale(1.85);
-    transform-origin: top center;
+    height: 100px;
   }
   .header.atTop .burger {
     position: absolute;
@@ -146,11 +146,10 @@ nav {
     padding-bottom: var(--space-m);
   }
   .header.atTop .logo img {
-    transform: scale(1.5);
-    transform-origin: top center;
+    height: 80px;
   }
   .header.atTop nav {
-    transform: translateY(calc(var(--space-m) / 1.5));
+    transform: none;
   }
 }
 .menuItem {
