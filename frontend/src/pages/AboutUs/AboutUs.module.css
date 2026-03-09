@@ -1,6 +1,5 @@
 :root {
   --color-satin: #F2F2F2;
-  --color-froly: #f47393;
   --color-java-porcelain: #f7f4ef;
 }
 
@@ -151,6 +150,11 @@
   border-radius: 50%;
   object-fit: cover;
   margin-bottom: var(--space-s);
+}
+.committeeItem.card h3.title {
+  font-family: var(--font-sans);
+  color: var(--title-color, var(--color-java-dark));
+  font-size: 1.25rem;
 }
 .committeeItem h3 {
   margin: var(--space-xs) 0;

@@ -19,7 +19,7 @@
 
 .card h3.title {
   font-family: var(--font-sans);
-  color: var(--title-color, var(--color-froly));
+  color: var(--title-color, var(--color-java-dark));
   margin-top: 0;
   margin-bottom: var(--space-s);
   font-size: 1.75rem; 
