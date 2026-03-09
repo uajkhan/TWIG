@@ -7,6 +7,10 @@ import styles from './Home.module.css';
 import { getPartners } from '../../services/api';
 import { normalizeList, getFileUrl } from '../../utils/strapi';
 
+// Hover image is used as CSS background on hover for Vision card (matches live site)
+import visionHover from '../../assets/vision.jpg';
+
+
 export default function Home() {
   const [partners, setPartners] = React.useState([]);
 
@@ -26,6 +30,7 @@ export default function Home() {
     {
       title: 'Our Vision',
       body: 'To create a vibrant, inclusive community where international women in Uzbekistan feel connected, supported, and empowered.',
+      hoverImg: visionHover,
       titleColor: 'var(--color-froly)', /* Pink */
     },
     {
@@ -100,6 +105,7 @@ export default function Home() {
                 key={title}
                 title={title}
                 body={body}
+                hoverImg={hoverImg}
                 titleColor={titleColor}
               />
             ))}

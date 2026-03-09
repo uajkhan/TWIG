@@ -85,6 +85,12 @@
   opacity: 0.7; /* Light wash on hover to keep text readable */
 }
 
+/* Match live site: cards with image hover keep base elevation (no extra lift) */
+.hasHoverImg:hover {
+  transform: none;
+  box-shadow: var(--card-shadow);
+}
+
 .hasHoverImg:hover h3,
 .hasHoverImg:hover p {
   color: var(--color-text);
