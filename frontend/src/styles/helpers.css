@@ -1,0 +1,8 @@
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+.section {
+  padding: var(--space-xl) 0;
+}

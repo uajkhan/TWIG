@@ -1,0 +1,43 @@
+.section {
+  padding: 4rem 0;
+}
+
+.bgWhite {
+  background-color: var(--color-background);
+}
+
+.bgGray {
+  background-color: var(--color-surface);
+  /* Optional top/bottom borders for separation if desired by the design system */
+  /* border-top: 1px solid var(--color-border); */
+  /* border-bottom: 1px solid var(--color-border); */
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.header h2 {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.header p {
+  font-size: 1.125rem;
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 3rem 0;
+  }
+  .header h2 {
+    font-size: 2rem;
+  }
+}

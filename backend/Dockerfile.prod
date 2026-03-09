@@ -1,0 +1,27 @@
+# Production Strapi Dockerfile
+FROM node:20-alpine AS base
+
+RUN apk add --no-cache \
+    build-base \
+    gcc \
+    autoconf \
+    automake \
+    zlib-dev \
+    libpng-dev \
+    vips-dev \
+    git
+
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci --omit=dev
+COPY . .
+
+# Build admin and API
+ENV NODE_ENV=production
+RUN npm run build
+
+EXPOSE 1337
+ENV NODE_ENV=production
+HEALTHCHECK --interval=30s --timeout=5s --start-period=60s --retries=3 \
+  CMD wget -q -O /dev/null http://localhost:1337/_health || exit 1
+CMD ["npm", "run", "start"]

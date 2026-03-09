@@ -1,0 +1,207 @@
+.footer {
+  background: #0b8172; /* your Java teal */
+  color: #fff;
+  padding: var(--space-l) 0;
+}
+
+/* three columns, centered & evenly spaced */
+.sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-l);
+  text-align: center;
+  margin-bottom: var(--space-m);
+}
+
+.newsletter h3,
+.contact h3,
+.connect h3 {
+  margin-bottom: var(--space-s);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Newsletter form */
+.form {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-xs);
+  
+}
+
+.form input {
+  flex: 1;
+  padding: var(--space-s);
+  border: none;
+color:#3e3e3e;
+  font-size:110%;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.form button {
+  padding: var(--space-s) var(--space-m);
+  background: var(--color-pictonBlue);
+  color:#3e3e3e;
+  font-size:110%;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.form button:hover {
+  background: var(--color-java-dark);
+  color: var(--color-java-porcelain);
+}
+.cta {
+  display: inline-block;
+  padding: var(--space-s) var(--space-l);
+  background: var(--color-froly);
+  color: var(--color-java-porcelain);
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background var(--transition-fast),
+              color var(--transition-fast);
+}
+.cta:hover {
+  background: var(--color-satin);
+  color: #3e3e3e;
+}
+
+/* Contact links */
+.contact p,
+.contact a {
+  color: #fff;
+  margin: var(--space-xs) 0;
+}
+
+/* Social links */
+.social {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social li {
+  margin-bottom: var(--space-xs);
+}
+
+.social a {
+  color: #fff;
+  transition: color var(--transition-fast);
+}
+
+.social a:hover {
+  color: var(--color-pictonBlue);
+}
+
+/* Copyright */
+.copy {
+  text-align: center;
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.75);
+}
+
+/* Add this for the new "Website developed by Orionect Technologies" section */
+.developer {
+  text-align: center;
+  margin-top: var(--space-m);
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.75);
+}
+
+.developer a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.developer a:hover {
+  color: var(--color-java-porcelain);
+}
+
+/* Add this for positioning the email CTA in the corner */
+.ctaContainer {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+}
+
+.cta {
+  display: inline-block;
+  padding: var(--space-s) var(--space-l);
+  background: var(--color-froly);
+  color: var(--color-java-porcelain);
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background var(--transition-fast),
+              color var(--transition-fast);
+}
+
+.cta:hover {
+  background: var(--color-satin);
+  color: #3e3e3e;
+}
+
+/* Position the footer relatively for the CTA to be placed correctly */
+.footer {
+  background: #0b8172; /* your Java teal */
+  color: #fff;
+  padding: var(--space-l) 0;
+  position: relative;
+}
+
+/* Adjusting other styles to keep footer clean and readable */
+.sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-l);
+  text-align: center;
+  margin-bottom: var(--space-m);
+}
+
+/* Add this for positioning the "Website developed by" in the corner */
+.developerContainer {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  text-align: right;
+}
+
+.developer {
+  font-size: 0.875rem;
+  color: #fff;
+  margin: 0;
+}
+
+.developer a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.developer a:hover {
+  color: var(--color-java-porcelain);
+}
+
+/* Position the footer relatively for the "Website developed by" link to be placed correctly */
+.footer {
+  background: #0b8172; /* your Java teal */
+  color: #fff;
+  padding: var(--space-l) 0;
+  position: relative;
+}
+
+/* Adjusting other styles to keep footer clean and readable */
+.sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-l);
+  text-align: center;
+  margin-bottom: var(--space-m);
+}
+

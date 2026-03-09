@@ -1,0 +1,179 @@
+:root {
+  --color-java:           #8fd6de;
+  --color-java-dark:      #214f47;
+  --color-froly:          #f47393;
+  --color-button-green:   #0b8172;
+  --color-java-porcelain: #f7f4ef;
+  --color-ebb:            #ece4e2;
+  --space-xs:             0.5rem;
+  --space-s:              0.75rem;
+  --space-m:              1rem;
+  --space-l:              1.5rem;
+  --space-xl:             2.5rem;
+  --transition-fast:      0.4s ease-in-out;
+  --card-shadow:          0 2px 6px rgba(0,0,0,0.1);
+  --card-shadow-hover:    0 4px 12px rgba(0,0,0,0.15);
+  --font-family:          'Segoe UI', sans-serif;
+}
+
+.hero {
+  position: relative;
+  height: 70vh;
+  overflow: hidden;
+}
+
+/* 2) Welcome banner */
+.welcomeBanner {
+  position: relative;
+  background: url('../../assets/banner-bg5.jpg') center/cover no-repeat;
+  padding: var(--space-xl) 0;
+  text-align: center;
+  color: var(--color-java-dark);
+}
+.welcomeBanner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.75); /* tweak alpha as needed */
+  z-index: 0;
+}
+.welcomeBanner .container,
+.welcomeBanner h1,
+.welcomeBanner p,
+.welcomeBanner .cta {
+  position: relative;
+  z-index: 1;
+}
+.welcomeBanner h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  color: var(--color-java-dark);
+  text-shadow: 0 1px 3px rgba(255,255,255,0.6);
+}
+.welcomeBanner p {
+  margin: var(--space-s) 0 var(--space-l);
+  font-size: 1.25rem;
+  color: var(--color-java-dark);
+  text-shadow: 0 1px 2px rgba(255,255,255,0.6);
+}
+
+/* exactly the same CTA everywhere */
+.cta {
+  display: inline-block;
+  padding: var(--space-s) var(--space-l);
+  background: var(--color-button-green); /* Consistent background color */
+  color: var(--color-java-porcelain); /* Text color */
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.125rem; /* Ensuring all buttons have same font size */
+  text-align: center;
+  transition: background var(--transition-fast),
+              color var(--transition-fast);
+}
+
+/* Hover state for all buttons */
+.cta:hover {
+  background: var(--color-java-dark); /* Darker background on hover */
+  color: var(--color-java-porcelain);  /* Keep the text color consistent */
+}
+
+/* 3) “What is TWIG” */
+.whatSection {
+  background: var(--color-ebb);
+  padding: var(--space-xxl) 0;
+  padding-top: 5rem;
+}
+.whatSection .container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.whatSection h2 {
+  font-family: serif;
+  font-size: 2.25rem;
+  font-weight: normal;
+  text-transform: uppercase;
+  color: var(--color-java-dark);
+  margin: 0 auto var(--space-m);
+  text-align: center;
+  position: relative;
+}
+.whatSection h2::after {
+  content: '';
+  display: block;
+  width: 3rem;
+  height: 2px;
+  background: #c59d5f;
+  margin: var(--space-xs) auto 0;
+}
+.whatText {
+  margin-top: var(--space-l);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+.whatText p:first-child {
+  padding-left: var(--space-m);
+  border-left: 4px solid #c59d5f;
+}
+.whatText p {
+  margin: 0;
+  color: var(--color-java-dark);
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* 4) Vision & Mission Cards */
+.infoSection {
+  background: var(--color-ebb);
+  padding: var(--space-xl) 0;
+}
+/* Removed cards and grid styles, now in InfoCard.module.css */
+
+/* 5) Partners Banner */
+.partnersBanner {
+  position: relative;
+  background: url('../../assets/banner-bg2.jpg') center/cover no-repeat;
+  padding: var(--space-xl) 0;
+  text-align: center;
+  color: var(--color-java-dark);
+}
+.partnersBanner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.75);
+  z-index: 0;
+}
+.partnersBanner .container,
+.partnersBanner h2 {
+  position: relative;
+  z-index: 1;
+}
+.partnersBanner h2 {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--color-java-dark);
+  text-shadow: 0 1px 2px rgba(255,255,255,0.6);
+}
+
+/* 6) Partners Grid */
+.partnersSection {
+  background: var(--color-ebb);
+  padding: var(--space-xl) 0;
+}
+/* Removed partner grid styles, now in PartnerGrid.module.css */
+.partner {
+  padding: var(--space-s);
+}
+.partner img {
+  max-height: 80px;
+  max-width: 160px;
+  object-fit: contain;
+  display: block;
+}
+/* Let partner logos scale up more like prod */
+.partnersSection img {
+  width: clamp(180px, 22vw, 260px);
+  height: auto;
+}

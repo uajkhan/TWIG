@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "title": "First General Meeting",
+    "date": "September 2025",
+    "location": "TBD",
+    "summary": "Join us for an evening of networking over light refreshments in a relaxed setting to welcome the new term.",
+    "images": [
+      "generalMeeting1.jpg",
+      "generalMeeting.jpg"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Newcomers Lunch",
+    "date": "November 2025",
+    "location": "TBD",
+    "summary": "A warm and casual welcome lunch for new members to meet the TWIG community and learn about upcoming opportunities.",
+    "images": [
+      "welcome-lunch.jpg",
+      "welcome-lunch1.jpg"
+    ]
+  }
+]

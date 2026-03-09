@@ -1,0 +1,214 @@
+/* src/components/Navbar/Navbar.module.css */
+
+/* ── Sticky header ── */
+.header {
+  position: sticky;
+  top: 0;
+  /* ① background image + fallback color */
+  background: var(--nav-bg) center/cover no-repeat,
+              var(--color-ebb);
+  box-shadow: 0 2px 4px #0048cd40;
+  z-index: 100;
+  overflow: visible;
+  transition: padding-bottom 0.3s ease-in-out;
+  /* ② establish stacking context for overlay */
+  position: relative;
+}
+
+/* ── White overlay to lighten the bg ── */
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.87);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ── Inner flex container ── */
+.inner {
+  position: relative;    /* to sit ABOVE the overlay */
+  z-index: 2;            /* above the ::before */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(var(--space-s) + 0.8rem) 0;
+}
+
+/* ── Logo styling ── */
+.logo img {
+  height: calc(40px + 0.8rem);
+  transition: transform 0.3s ease-in-out;
+}
+
+/* ── Desktop nav menu ── */
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: var(--space-m);
+}
+
+/* allow us to slide the desktop menu */
+nav {
+  transition: transform 0.3s ease-in-out;
+}
+
+.menu li a {
+  font-weight: 500;
+  color: var(--color-java-dark);
+  padding: var(--space-xs) 0;
+  transition: color var(--transition-fast);
+}
+.menu li a:hover {
+  color: #3f3f3f;
+}
+.active {
+  color: var(--color-deepBlush);
+  border-bottom: 2px solid var(--color-deepBlush);
+}
+
+/* ── Hamburger (hidden on desktop) ── */
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 32px;
+  height: 24px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  z-index: 2; /* above overlay */
+}
+.line {
+  width: 100%;
+  height: 3px;
+  background: var(--color-java-dark);
+}
+
+/* ── Mobile styles ── */
+@media (max-width: 767px) {
+  .inner {
+    justify-content: flex-start;
+  }
+  .burger {
+    display: flex;
+    margin-left: auto;
+  }
+  .menu {
+    position: absolute;
+    top: 100%;
+    left: 0; right: 0;
+    background: var(--color-ebb);
+    flex-direction: column;
+    align-items: center;
+    padding-top: var(--space-l);
+    transform: translateY(-200%);
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    z-index: 2;
+  }
+  .menu.open {
+    transform: translateY(0);
+  }
+  .menu li + li {
+    margin-top: var(--space-s);
+  }
+  .menu li a {
+    padding: var(--space-m);
+    font-size: 1.125rem;
+  }
+
+  .header.atTop {
+    padding-bottom: var(--space-l);
+  }
+  .header.atTop .inner {
+    justify-content: center;
+  }
+  .header.atTop .logo img {
+    transform: scale(1.85);
+    transform-origin: top center;
+  }
+  .header.atTop .burger {
+    position: absolute;
+    right: var(--space-m);
+    top: 50%;
+    transform: translateY(-50%);
+    margin-left: 0;
+  }
+}
+
+/* ── Desktop atTop (wider screens) ── */
+@media (min-width: 768px) {
+  .header.atTop {
+    padding-bottom: var(--space-m);
+  }
+  .header.atTop .logo img {
+    transform: scale(1.5);
+    transform-origin: top center;
+  }
+  .header.atTop nav {
+    transform: translateY(calc(var(--space-m) / 1.5));
+  }
+}
+.menuItem {
+  position: relative;
+}
+
+.dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdownLabel::after {
+  content: ' ▼';
+  font-size: 0.7em;
+}
+
+/* --- Submenu Styling (Enhanced) --- */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: rgba(255, 255, 255, 0.356);   /* translucent white */
+  backdrop-filter: blur(6px);             /* soft background blur */
+  border-radius: 10px;                    /* rounded corners */
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  z-index: 10;
+  min-width: 220px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.menuItem:hover .submenu {
+  display: block;
+}
+
+.submenu li a {
+  display: block;
+  padding: 0.5rem 1.25rem;
+  white-space: nowrap;
+  color: var(--color-java-dark);
+  font-weight: 500;
+  transition: background 0.5s ease, color 0.5s ease;
+  border-left: 4px solid transparent;
+}
+
+.submenu li a:hover {
+  background-color: rgba(143, 214, 222, 0.15); /* soft java highlight */
+  color: var(--color-button-green);
+  border-left-color: var(--color-button-green);
+  text-decoration: none;
+}
+
+.submenu li .active {
+  font-weight: 600;
+  color: var(--color-button-green);
+  background-color: rgba(143, 214, 222, 0.1);
+  border-left-color: var(--color-button-green);
+}

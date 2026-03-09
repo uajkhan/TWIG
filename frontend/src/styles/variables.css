@@ -1,0 +1,61 @@
+:root {
+  /* Palette */
+  --color-ebb:        #E9E1E0;
+  --color-deepBlush:  #EA778C;
+  --color-pictonBlue: #58B5EF;
+  --color-java:       #17C9B1;
+  /* for dark text on light */
+  --color-java-dark:  #155b50;
+
+   /* New TWIG palette */
+  --color-regent-st-blue:  #A2DFE7; /* RGB(162,223,231) */
+  --color-madang:          #9DECB4; /* RGB(157,236,180) */
+  --color-tuft-bush:       #FFDDC9; /* RGB(255,221,201) */
+  --color-satin:            #F2F2F2; /* RGB(242,242,242) */
+  --color-froly:          #f47393; /* RGB(244,115,147) */
+  --color-porcelain:      #E8F0F2; /* RGB(232,240,242) */
+
+
+  /* Re-map semantic names to your new palette */
+  --color-java:            var(--color-regent-st-blue);  /* primary links/buttons */
+  --color-java-dark:       #0A4D4E; /* keep a dark text color for contrast */
+  --color-deepBlush:       var(--color-madang);          /* accents, underlines */
+  --color-pictonBlue:      var(--color-tuft-bush);       /* hover bg */
+   /* section bg */
+  
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-s:  1rem;
+  --space-m:  1.5rem;
+  --space-l:  3rem;
+  --space-xl: 5rem;
+
+  /* Container */
+  --container-max:     1200px;
+  --container-padding: var(--space-s);
+
+  /* Shadows */
+  --card-shadow:       0 1px 6px rgba(0,0,0,0.08);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.12);
+
+  /* Fonts */
+
+  --font-sans: 'Montserrat', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans‑serif;
+  --font-family:        'Inter',sans-serif;
+  --heading-line-height:1.2;
+  --body-line-height:   1.6;
+
+  --transition-fast:    0.25s ease;
+
+
+    --banner‐pattern: url('../assets/banner-bg5.jpg');
+  --partners-pattern: url('../assets/banner-bg2.jpg');
+
+  /* colors */
+  --fade‐alpha: 0.75;             /* overlay opacity */
+  --btn‐bg: var(--color-froly);
+  --btn‐hover‐bg: var(--color-satin);
+  --btn‐text: var(--color-java-porcelain);
+  --btn‐hover-text: #3e3e3e;
+}

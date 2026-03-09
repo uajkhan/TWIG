@@ -1,0 +1,23 @@
+.partnersGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0 0.75rem;
+}
+
+.partner {
+  padding: 0.75rem;
+}
+
+.partner img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .partnersGrid {
+    gap: 2rem;
+  }
+}

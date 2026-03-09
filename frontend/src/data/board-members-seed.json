@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Anna Durmus",
+    "role": "President",
+    "photo": "Anna.jpg",
+    "bio": "Anna joins us as President for the 2025-2026 term."
+  },
+  {
+    "name": "Ummarah Javed",
+    "role": "Vice President",
+    "photo": "Me.jpg",
+    "bio": ""
+  },
+  {
+    "name": "Beate Lukavsky",
+    "role": "Treasurer",
+    "photo": "Beate.jpg",
+    "bio": ""
+  },
+  {
+    "name": "Niveen Qanabta",
+    "role": "Events Coordinator",
+    "photo": "Niveen.jpg",
+    "bio": ""
+  },
+  {
+    "name": "Ishani Kaul Raina",
+    "role": "Communication Lead",
+    "photo": "board1.jpg",
+    "bio": ""
+  },
+  {
+    "name": "Sarah Shehryar",
+    "role": "Club Coordinator",
+    "photo": "sheh.jpeg",
+    "bio": ""
+  },
+  {
+    "name": "Julcit Stolpe",
+    "role": "Membership and Outreach",
+    "photo": "Julcit.jpg",
+    "bio": ""
+  }
+]

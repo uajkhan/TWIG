@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Anna Durmus",
+    "role": "President",
+    "photoFilename": "board3.png",
+    "bio": ""
+  },
+  {
+    "id": 2,
+    "name": "Ummarah Javed",
+    "role": "Vice President",
+    "photoFilename": "board4.png",
+    "bio": ""
+  },
+  {
+    "id": 3,
+    "name": "Beate Lukavsky",
+    "role": "Treasurer",
+    "photoFilename": "board5.png",
+    "bio": ""
+  },
+  {
+    "id": 4,
+    "name": "Niveen Qanabta",
+    "role": "Events Coordinator",
+    "photoFilename": "board6.png",
+    "bio": ""
+  },
+  {
+    "id": 5,
+    "name": "Ishani Kaul Raina",
+    "role": "Communication Lead",
+    "photoFilename": "board7.png",
+    "bio": ""
+  },
+  {
+    "id": 6,
+    "name": "Sarah Shehryar",
+    "role": "Club Coordinator",
+    "photoFilename": "board8.png",
+    "bio": ""
+  },
+  {
+    "id": 7,
+    "name": "Julcit Stople",
+    "role": "Membership and Outreach",
+    "photoFilename": "board9.png",
+    "bio": ""
+  }
+]

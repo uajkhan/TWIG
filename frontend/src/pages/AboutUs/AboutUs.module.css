@@ -1,0 +1,222 @@
+:root {
+  --color-satin: #F2F2F2;
+  --color-froly: #f47393;
+  --color-java-porcelain: #f7f4ef;
+}
+
+/* 1) Top Banner overrides */
+.banner {
+  position: relative;
+  background: url('../../assets/banner-bg5.jpg') center/cover no-repeat;
+  padding: var(--space-xl) 0;
+  text-align: center;
+  color: var(--color-java-dark);
+}
+.banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.75);
+  z-index: 0;
+}
+.banner .container,
+.banner h1,
+.banner p {
+  position: relative;
+  z-index: 1;
+}
+.banner h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  color: var(--color-java-dark);
+  text-shadow: 0 1px 3px rgba(255,255,255,0.6);
+}
+.banner p {
+  margin: var(--space-s) 0 var(--space-l);
+  font-size: 1.25rem;
+  color: var(--color-java-dark);
+  text-shadow: 0 1px 2px rgba(255,255,255,0.6);
+}
+
+/* Our Story Section */
+.storySection {
+  background: var(--color-ebb);
+  padding: var(--space-xl) 0;
+}
+.storyWrapper {
+  display: grid;
+  gap: var(--space-l);
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .storyWrapper {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+.text h2 {
+  margin-top: 0;
+  color: var(--color-java-dark);
+  font-size: 2rem;
+}
+.text p {
+  color: var(--color-java-dark);
+  line-height: var(--body-line-height);
+  margin-bottom: var(--space-m);
+}
+.imageWrapper img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* CTA same as Home */
+.cta {
+  display: inline-block;
+  padding: var(--space-s) var(--space-l);
+  background: var(--color-button-green); /* Consistent background color */
+  color: var(--color-java-porcelain); /* Text color */
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.125rem; /* Ensuring all buttons have same font size */
+  text-align: center;
+  transition: background var(--transition-fast),
+              color var(--transition-fast);
+}
+
+/* Hover state for all buttons */
+.cta:hover {
+  background: var(--color-java-dark); /* Darker background on hover */
+  color: var(--color-java-porcelain);  /* Keep the text color consistent */
+}
+
+/* 3) Committee Banner */
+.committeeBanner {
+  position: relative;
+  background: url('../../assets/banner-bg2.jpg') center/cover no-repeat;
+  padding: var(--space-xl) 0;
+  text-align: center;
+  color: var(--color-java-dark);
+}
+.committeeBanner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.75);
+  z-index: 0;
+}
+.committeeBanner .container,
+.committeeBanner h2,
+.committeeBanner p {
+  position: relative;
+  z-index: 1;
+}
+.committeeBanner h2 {
+  margin: 0 0 var(--space-m);
+  font-size: 2rem;
+  color: var(--color-java-dark);
+  text-shadow: 0 1px 2px rgba(255,255,255,0.6);
+}
+.committeeBanner p {
+  margin: var(--space-xs) auto;
+  max-width: 800px;
+  line-height: 1.6;
+}
+
+/* 4) Committee Grid */
+.committeeSection {
+  background: var(--color-ebb);
+  padding: var(--space-xl) 0;
+}
+.committeeGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-l);
+}
+.committeeItem {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  width: 240px;
+  padding: var(--space-m);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.committeePhoto {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: var(--space-s);
+}
+.committeeItem h3 {
+  margin: var(--space-xs) 0;
+  color: var(--color-java-dark);
+  font-size: 1.25rem;
+}
+.committeeItem p {
+  margin: 0;
+  color: var(--color-java-dark);
+}
+
+
+/* Swiper gallery styling removed, now embedded in GallerySwiper shared component */
+
+/* When wrapping GallerySwiper (or CommitteeGrid) in a PageSection, we often want to strip padding */
+.committeeSectionOverrides {
+  padding-top: 0 !important;
+}
+
+.committeeItemOverrides {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 240px;
+  padding: var(--space-m);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+}
+.committeeItemOverrides:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+
+
+
+/* Removed old partners Grid styling, now in PartnerGrid.module.css */
+
+
+/* Partners Section */
+.partnersSection {
+  background: var(--color-ebb);
+  padding: var(--space-xl) 0;
+  text-align: center;
+}
+
+.partnersIntro {
+  max-width: 800px;
+  margin: 0 auto var(--space-xl);
+  text-align: center;
+}
+
+.partnersIntro h2 {
+  margin-top: 0;
+  color: var(--color-java-dark);
+  font-size: 2rem;
+}
+
+.partnersIntro p {
+  color: var(--color-java-dark);
+  line-height: var(--body-line-height);
+  text-align: justify;
+}
+
+/* Removed redundant partner styling */

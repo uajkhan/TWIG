@@ -1,0 +1,1023 @@
+{
+  "src/assets/arts1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts1/arts1"
+  },
+  "src/assets/arts10.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts10/arts10"
+  },
+  "src/assets/arts2.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts2/arts2"
+  },
+  "src/assets/arts3.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts3/arts3"
+  },
+  "src/assets/arts4.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts4/arts4"
+  },
+  "src/assets/arts5.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts5/arts5"
+  },
+  "src/assets/arts6.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts6/arts6"
+  },
+  "src/assets/arts7.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts7/arts7"
+  },
+  "src/assets/arts8.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts8/arts8"
+  },
+  "src/assets/arts9.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/arts9/arts9"
+  },
+  "src/assets/banner-bg.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/banner-bg/banner-bg"
+  },
+  "src/assets/banner-bg1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/banner-bg1/banner-bg1"
+  },
+  "src/assets/banner-bg2.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/banner-bg2/banner-bg2"
+  },
+  "src/assets/banner-bg3.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/banner-bg3/banner-bg3"
+  },
+  "src/assets/banner-bg4.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/banner-bg4/banner-bg4"
+  },
+  "src/assets/banner-bg5.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/banner-bg5/banner-bg5"
+  },
+  "src/assets/banner-bg6.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/banner-bg6/banner-bg6"
+  },
+  "src/assets/banner-bg7.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/banner-bg7/banner-bg7"
+  },
+  "src/assets/board1.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/board1/board1"
+  },
+  "src/assets/board2.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/board2/board2"
+  },
+  "src/assets/board3.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/board3/board3"
+  },
+  "src/assets/board4.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/board4/board4"
+  },
+  "src/assets/car1.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/car1/car1"
+  },
+  "src/assets/car2.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/car2/car2"
+  },
+  "src/assets/car3.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/car3/car3"
+  },
+  "src/assets/carousel.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/carousel/carousel"
+  },
+  "src/assets/carousel.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/carousel/carousel"
+  },
+  "src/assets/carousel1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/carousel1/carousel1"
+  },
+  "src/assets/carousel2.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/carousel2/carousel2"
+  },
+  "src/assets/carousel2.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/carousel2/carousel2"
+  },
+  "src/assets/carousel3.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/carousel3/carousel3"
+  },
+  "src/assets/logo.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/logo/logo"
+  },
+  "src/assets/mission.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/mission/mission"
+  },
+  "src/assets/nav-bg.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/nav-bg/nav-bg"
+  },
+  "src/assets/nav-bg1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/nav-bg1/nav-bg1"
+  },
+  "src/assets/nav-bg2.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/nav-bg2/nav-bg2"
+  },
+  "src/assets/nav-bg3.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/nav-bg3/nav-bg3"
+  },
+  "src/assets/nav-bg4.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/nav-bg4/nav-bg4"
+  },
+  "src/assets/uzbek.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/uzbek/uzbek"
+  },
+  "src/assets/uzbek1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/uzbek1/uzbek1"
+  },
+  "src/assets/uzbek2.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/uzbek2/uzbek2"
+  },
+  "src/assets/uzbek3.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/uzbek3/uzbek3"
+  },
+  "src/assets/uzbek4.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/uzbek4/uzbek4"
+  },
+  "src/assets/uzbek5.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/uzbek5/uzbek5"
+  },
+  "src/assets/vision.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/vision/vision"
+  },
+  "src/assets/charity/arts.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/charity/arts/arts"
+  },
+  "src/assets/charity/arts.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/charity/arts/arts"
+  },
+  "src/assets/charity/arts1.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/charity/arts1/arts1"
+  },
+  "src/assets/charity/arts2.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/charity/arts2/arts2"
+  },
+  "src/assets/charity/arts3.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/charity/arts3/arts3"
+  },
+  "src/assets/charity/arts4.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/charity/arts4/arts4"
+  },
+  "src/assets/charity/arts5.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/charity/arts5/arts5"
+  },
+  "src/assets/members/Anna.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/anna/anna"
+  },
+  "src/assets/members/Beate.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/beate/beate"
+  },
+  "src/assets/members/General Meeting Background.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/general-meeting-background/general-meeting-background"
+  },
+  "src/assets/members/Julcit.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/julcit/julcit"
+  },
+  "src/assets/members/Me.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/me/me"
+  },
+  "src/assets/members/Mission.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/mission/mission"
+  },
+  "src/assets/members/Niveen.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/niveen/niveen"
+  },
+  "src/assets/members/Vision.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/vision/vision"
+  },
+  "src/assets/members/board1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/board1/board1"
+  },
+  "src/assets/members/board1.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/board1/board1"
+  },
+  "src/assets/members/board2.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/board2/board2"
+  },
+  "src/assets/members/board3.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/board3/board3"
+  },
+  "src/assets/members/board4.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/board4/board4"
+  },
+  "src/assets/members/career.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/career/career"
+  },
+  "src/assets/members/career1.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/career1/career1"
+  },
+  "src/assets/members/sheh.jpeg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/members/sheh/sheh"
+  },
+  "src/assets/events/career.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/events/career/career"
+  },
+  "src/assets/events/career1.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/events/career1/career1"
+  },
+  "src/assets/events/generalMeeting.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/events/generalmeeting/generalmeeting"
+  },
+  "src/assets/events/generalMeeting1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/events/generalmeeting1/generalmeeting1"
+  },
+  "src/assets/events/spring.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/events/spring/spring"
+  },
+  "src/assets/events/spring1.png": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/events/spring1/spring1"
+  },
+  "src/assets/events/welcome-lunch.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/events/welcome-lunch/welcome-lunch"
+  },
+  "src/assets/events/welcome-lunch1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/events/welcome-lunch1/welcome-lunch1"
+  },
+  "src/assets/new/1.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/new/1/1"
+  },
+  "src/assets/new/2.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/new/2/2"
+  },
+  "src/assets/new/4.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/new/4/4"
+  },
+  "src/assets/new/Ishani.jpg": {
+    "sizes": [
+      320,
+      480,
+      640,
+      800,
+      1200,
+      1600
+    ],
+    "base": "/optimized/new/ishani/ishani"
+  },
+  "src/assets/partners/hilton-hotel.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/hilton-hotel/hilton-hotel"
+  },
+  "src/assets/partners/hilton.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/hilton/hilton"
+  },
+  "src/assets/partners/hotel-transylvania.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/hotel-transylvania/hotel-transylvania"
+  },
+  "src/assets/partners/hyatt-logo.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/hyatt-logo/hyatt-logo"
+  },
+  "src/assets/partners/hyatt.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/hyatt/hyatt"
+  },
+  "src/assets/partners/marriott.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/marriott/marriott"
+  },
+  "src/assets/partners/output-onlinepngtools.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/output-onlinepngtools/output-onlinepngtools"
+  },
+  "src/assets/partners/partner1.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/partner1/partner1"
+  },
+  "src/assets/partners/partner2.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/partner2/partner2"
+  },
+  "src/assets/partners/partner3.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/partner3/partner3"
+  },
+  "src/assets/partners/partner4.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/partner4/partner4"
+  },
+  "src/assets/partners/partner5.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/partner5/partner5"
+  },
+  "src/assets/partners/radisson.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/radisson/radisson"
+  },
+  "src/assets/partners/rmada.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/rmada/rmada"
+  },
+  "src/assets/partners/swiss.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/swiss/swiss"
+  },
+  "src/assets/partners/wynda.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/wynda/wynda"
+  },
+  "src/assets/partners/wyndam-removebg-preview.png": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/wyndam-removebg-preview/wyndam-removebg-preview"
+  },
+  "src/assets/partners/wyndam.jpg": {
+    "sizes": [
+      80,
+      160,
+      320
+    ],
+    "base": "/optimized/partners/wyndam/wyndam"
+  }
+}
