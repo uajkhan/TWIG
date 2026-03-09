@@ -149,6 +149,9 @@ export default function AboutUs() {
                 title={member.role}
                 body={member.name}
                 icon={getPhotoSrc(member)}
+                photoSize={member.photoSize}
+                roleFontSize={member.roleFontSize}
+                roleColor={member.roleColor}
                 className={styles.committeeItemOverrides}
               />
             ))}

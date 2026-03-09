@@ -4,14 +4,20 @@
     "name": "Anna Durmus",
     "role": "President",
     "photoFilename": "board3.png",
-    "bio": ""
+    "bio": "",
+    "photoSize": 140,
+    "roleFontSize": 2.0,
+    "roleColor": "#0b8172"
   },
   {
     "id": 2,
     "name": "Ummarah Javed",
     "role": "Vice President",
     "photoFilename": "board4.png",
-    "bio": ""
+    "bio": "",
+    "photoSize": 100,
+    "roleFontSize": 1.2,
+    "roleColor": "#1f8a50"
   },
   {
     "id": 3,

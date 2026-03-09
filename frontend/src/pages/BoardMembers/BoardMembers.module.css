@@ -21,7 +21,7 @@
   background: #fff;
   border-radius: 18px;
   box-shadow: var(--card-shadow);
-  padding: calc(var(--space-l) + 60px) var(--space-l) var(--space-l);
+  padding: calc(var(--member-photo-size, 120px) / 2 + 60px) var(--space-l) var(--space-l);
   position: relative;
   text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -47,11 +47,11 @@
 
 .photoWrapper {
   position: absolute;
-  top: -60px;
+  top: calc(var(--member-photo-size, 120px) / -2);
   left: 50%;
   transform: translateX(-50%);
-  width: 120px;
-  height: 120px;
+  width: var(--member-photo-size, 120px);
+  height: var(--member-photo-size, 120px);
   border-radius: 50%;
   background: #fff;
   padding: 4px;
@@ -76,8 +76,8 @@
 .role {
   margin-top: var(--space-m);
   margin-bottom: var(--space-xs);
-  color: var(--color-java-dark);
-  font-size: 1.6rem;
+  color: var(--member-role-color, var(--color-java-dark));
+  font-size: var(--member-role-size, 1.6rem);
   font-weight: 600;
   text-transform: capitalize;
 }

@@ -32,6 +32,18 @@
     "order": {
       "type": "integer",
       "default": 0
+    },
+    "photoSize": {
+      "type": "integer",
+      "default": 120
+    },
+    "roleFontSize": {
+      "type": "decimal",
+      "default": 1.6
+    },
+    "roleColor": {
+      "type": "string",
+      "default": "#0A4D4E"
     }
   }
 }

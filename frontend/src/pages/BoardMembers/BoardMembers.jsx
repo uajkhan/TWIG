@@ -62,8 +62,14 @@ export default function BoardMembers() {
           <div className={styles.cards}>
             {members.map((member) => {
               const photoSrc = getPhotoSrc(member);
+              const dynamicStyles = {
+                '--member-photo-size': `${member.photoSize || 120}px`,
+                '--member-role-size': `${member.roleFontSize || 1.6}rem`,
+                '--member-role-color': member.roleColor || 'var(--color-java-dark)'
+              };
+
               return (
-                <article key={member.id ?? member.documentId ?? member.name} className={styles.card}>
+                <article key={member.id} className={styles.card} style={dynamicStyles}>
                   <div className={styles.photoWrapper}>
                     {photoSrc ? (
                       <img

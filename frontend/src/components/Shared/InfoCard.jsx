@@ -9,12 +9,18 @@ export default function InfoCard({
   icon, 
   titleColor,
   accentColor,
+  photoSize,
+  roleFontSize,
+  roleColor,
   className = '' 
 }) {
   const cardStyle = {
     ...(hoverImg ? { '--hover-img': `url(${hoverImg})` } : {}),
     ...(titleColor ? { '--title-color': titleColor } : {}),
     ...(accentColor ? { '--accent-color': accentColor } : {}),
+    ...(photoSize ? { '--member-photo-size': `${photoSize}px` } : {}),
+    ...(roleFontSize ? { '--member-role-size': `${roleFontSize}rem` } : {}),
+    ...(roleColor ? { '--member-role-color': roleColor } : {}),
   };
   const classes = `${styles.card} ${hoverImg ? styles.hasHoverImg : ''} ${className}`.trim();
 

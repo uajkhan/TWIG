@@ -19,10 +19,10 @@
 
 .card h3.title {
   font-family: var(--font-sans);
-  color: var(--title-color, var(--color-java-dark));
+  color: var(--member-role-color, var(--title-color, var(--color-java-dark)));
   margin-top: 0;
   margin-bottom: var(--space-s);
-  font-size: 1.75rem; 
+  font-size: var(--member-role-size, 1.75rem); 
   font-weight: 500;
   position: relative;
   z-index: 2;
@@ -81,8 +81,8 @@
 /* Icon Support (used in Committee / Contacts) */
 .iconWrapper {
   margin-bottom: 1rem;
-  width: 120px;
-  height: 120px;
+  width: var(--member-photo-size, 120px);
+  height: var(--member-photo-size, 120px);
   border-radius: 50%;
   overflow: hidden;
   align-self: center; /* Center horizontally */

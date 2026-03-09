@@ -32,7 +32,7 @@ export default function Home() {
       title: 'Our Vision',
       body: 'To create a vibrant, inclusive community where international women in Uzbekistan feel connected, supported, and empowered.',
       hoverImg: visionHover,
-      titleColor: 'var(--color-froly)', /* Pink */
+      titleColor: 'var(--color-java-dark)', /* Dark Teal */
     },
     {
       title: 'Our Mission',

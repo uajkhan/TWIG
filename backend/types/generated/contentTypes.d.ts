@@ -455,8 +455,11 @@ export interface ApiBoardMemberBoardMember extends Struct.CollectionTypeSchema {
     name: Schema.Attribute.String & Schema.Attribute.Required;
     order: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
     photo: Schema.Attribute.Media<'images'>;
+    photoSize: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<120>;
     publishedAt: Schema.Attribute.DateTime;
     role: Schema.Attribute.String & Schema.Attribute.Required;
+    roleColor: Schema.Attribute.String & Schema.Attribute.DefaultTo<'#0A4D4E'>;
+    roleFontSize: Schema.Attribute.Decimal & Schema.Attribute.DefaultTo<1.6>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
