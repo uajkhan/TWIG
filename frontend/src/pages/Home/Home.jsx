@@ -7,10 +7,6 @@ import styles from './Home.module.css';
 import { getPartners } from '../../services/api';
 import { normalizeList, getFileUrl } from '../../utils/strapi';
 
-// Hover images are used as CSS backgrounds on hover
-import visionHover from '../../assets/vision.jpg';
-import missionHover from '../../assets/mission.jpeg';
-
 export default function Home() {
   const [partners, setPartners] = React.useState([]);
 
@@ -30,13 +26,11 @@ export default function Home() {
     {
       title: 'Our Vision',
       body: 'To create a vibrant, inclusive community where international women in Uzbekistan feel connected, supported, and empowered.',
-      hoverImg: visionHover,
       titleColor: 'var(--color-froly)', /* Pink */
     },
     {
       title: 'Our Mission',
       body: 'To foster friendship, cultural exchange, and personal growth through social connection, support, and community engagement.',
-      hoverImg: missionHover,
       titleColor: 'var(--color-froly)', /* Also Pink on twig.uz */
     },
   ];
@@ -106,7 +100,6 @@ export default function Home() {
                 key={title}
                 title={title}
                 body={body}
-                hoverImg={hoverImg}
                 titleColor={titleColor}
               />
             ))}
