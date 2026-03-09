@@ -31,11 +31,13 @@ export default function Home() {
       title: 'Our Vision',
       body: 'To create a vibrant, inclusive community where international women in Uzbekistan feel connected, supported, and empowered.',
       hoverImg: visionHover,
+      titleColor: 'var(--color-froly)', /* Pink */
     },
     {
       title: 'Our Mission',
       body: 'To foster friendship, cultural exchange, and personal growth through social connection, support, and community engagement.',
       hoverImg: missionHover,
+      titleColor: 'var(--color-froly)', /* Also Pink on twig.uz */
     },
   ];
 
@@ -99,12 +101,13 @@ export default function Home() {
       <section className={styles.infoSection}>
         <div className="container">
           <div className={styles.cards}>
-            {infoCards.map(({ title, body, hoverImg }) => (
+            {infoCards.map(({ title, body, hoverImg, titleColor }) => (
               <InfoCard
                 key={title}
                 title={title}
                 body={body}
                 hoverImg={hoverImg}
+                titleColor={titleColor}
               />
             ))}
           </div>

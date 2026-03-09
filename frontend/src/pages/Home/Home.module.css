@@ -1,20 +1,4 @@
-:root {
-  --color-java:           #8fd6de;
-  --color-java-dark:      #214f47;
-  --color-froly:          #f47393;
-  --color-button-green:   #0b8172;
-  --color-java-porcelain: #f7f4ef;
-  --color-ebb:            #ece4e2;
-  --space-xs:             0.5rem;
-  --space-s:              0.75rem;
-  --space-m:              1rem;
-  --space-l:              1.5rem;
-  --space-xl:             2.5rem;
-  --transition-fast:      0.4s ease-in-out;
-  --card-shadow:          0 2px 6px rgba(0,0,0,0.1);
-  --card-shadow-hover:    0 4px 12px rgba(0,0,0,0.15);
-  --font-family:          'Segoe UI', sans-serif;
-}
+/* 1) Local Reset & Variables (Inherited from global variables.css) */
 
 .hero {
   position: relative;
@@ -25,18 +9,21 @@
 /* 2) Welcome banner */
 .welcomeBanner {
   position: relative;
-  background: url('../../assets/banner-bg5.jpg') center/cover no-repeat;
+  background: var(--banner-pattern) center/cover no-repeat;
   padding: var(--space-xl) 0;
   text-align: center;
-  color: var(--color-java-dark);
+  color: var(--color-text);
 }
+
 .welcomeBanner::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(255,255,255,0.75); /* tweak alpha as needed */
+  background: var(--overlay-light);
+  opacity: var(--fade-alpha);
   z-index: 0;
 }
+
 .welcomeBanner .container,
 .welcomeBanner h1,
 .welcomeBanner p,
@@ -44,82 +31,87 @@
   position: relative;
   z-index: 1;
 }
+
 .welcomeBanner h1 {
   margin: 0;
-  font-size: 2.5rem;
-  color: var(--color-java-dark);
-  text-shadow: 0 1px 3px rgba(255,255,255,0.6);
+  font-size: 3rem; /* Slightly larger like live site */
+  color: var(--color-java); 
+  text-shadow: 0 1px 2px rgba(255,255,255,0.4);
 }
+
 .welcomeBanner p {
   margin: var(--space-s) 0 var(--space-l);
   font-size: 1.25rem;
-  color: var(--color-java-dark);
-  text-shadow: 0 1px 2px rgba(255,255,255,0.6);
+  color: var(--color-text);
 }
 
-/* exactly the same CTA everywhere */
+/* CTA button (using global brand variables) */
 .cta {
   display: inline-block;
-  padding: var(--space-s) var(--space-l);
-  background: var(--color-button-green); /* Consistent background color */
-  color: var(--color-java-porcelain); /* Text color */
+  padding: 0.75rem 2.5rem;
+  background: var(--btn-bg);
+  color: var(--btn-text);
   border-radius: 4px;
   text-decoration: none;
-  font-weight: 500;
-  font-size: 1.125rem; /* Ensuring all buttons have same font size */
+  font-family: var(--font-sans); /* Sans-serif buttons look better */
+  font-weight: 600;
+  font-size: 1rem;
   text-align: center;
-  transition: background var(--transition-fast),
-              color var(--transition-fast);
+  transition: all var(--transition-fast);
 }
 
-/* Hover state for all buttons */
 .cta:hover {
-  background: var(--color-java-dark); /* Darker background on hover */
-  color: var(--color-java-porcelain);  /* Keep the text color consistent */
+  background: var(--btn-hover-bg);
+  transform: translateY(-1px);
 }
 
 /* 3) “What is TWIG” */
 .whatSection {
   background: var(--color-ebb);
-  padding: var(--space-xxl) 0;
+  padding: var(--space-xl) 0;
   padding-top: 5rem;
 }
+
 .whatSection .container {
-  max-width: 800px;
   margin: 0 auto;
 }
+
 .whatSection h2 {
-  font-family: serif;
-  font-size: 2.25rem;
-  font-weight: normal;
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  font-weight: 400;
   text-transform: uppercase;
-  color: var(--color-java-dark);
+  color: var(--color-java); 
   margin: 0 auto var(--space-m);
   text-align: center;
   position: relative;
 }
+
 .whatSection h2::after {
   content: '';
   display: block;
   width: 3rem;
   height: 2px;
-  background: #c59d5f;
+  background: var(--color-accent);
   margin: var(--space-xs) auto 0;
 }
+
 .whatText {
   margin-top: var(--space-l);
   display: flex;
   flex-direction: column;
   gap: var(--space-m);
 }
+
 .whatText p:first-child {
   padding-left: var(--space-m);
-  border-left: 4px solid #c59d5f;
+  border-left: 4px solid var(--color-accent);
 }
+
 .whatText p {
   margin: 0;
-  color: var(--color-java-dark);
-  line-height: 1.6;
+  color: #0A4D4E; /* Dark teal text like live site */
+  line-height: var(--body-line-height);
   font-size: 1rem;
 }
 
@@ -128,32 +120,49 @@
   background: var(--color-ebb);
   padding: var(--space-xl) 0;
 }
-/* Removed cards and grid styles, now in InfoCard.module.css */
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch; /* Force equal height for all cards in a row */
+  gap: var(--space-m);
+}
+
+.cards > * {
+  flex: 1 1 400px;
+  max-width: 580px;
+  display: flex; /* Stretches the children components */
+}
 
 /* 5) Partners Banner */
 .partnersBanner {
   position: relative;
-  background: url('../../assets/banner-bg2.jpg') center/cover no-repeat;
+  background: var(--partners-pattern) center/cover no-repeat;
   padding: var(--space-xl) 0;
   text-align: center;
-  color: var(--color-java-dark);
+  color: var(--color-text);
 }
+
 .partnersBanner::before {
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(255,255,255,0.75);
+  background: var(--overlay-light);
+  opacity: var(--fade-alpha);
   z-index: 0;
 }
+
 .partnersBanner .container,
 .partnersBanner h2 {
   position: relative;
   z-index: 1;
 }
+
 .partnersBanner h2 {
   margin: 0;
   font-size: 2rem;
-  color: var(--color-java-dark);
+  color: var(--color-java); /* Teal heading */
   text-shadow: 0 1px 2px rgba(255,255,255,0.6);
 }
 
@@ -162,16 +171,18 @@
   background: var(--color-ebb);
   padding: var(--space-xl) 0;
 }
-/* Removed partner grid styles, now in PartnerGrid.module.css */
+
 .partner {
   padding: var(--space-s);
 }
+
 .partner img {
   max-height: 80px;
   max-width: 160px;
   object-fit: contain;
   display: block;
 }
+
 /* Let partner logos scale up more like prod */
 .partnersSection img {
   width: clamp(180px, 22vw, 260px);

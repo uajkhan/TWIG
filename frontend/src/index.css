@@ -49,21 +49,19 @@ li {
   margin-bottom: var(--space-s);
 }
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-sans);
-  font-weight: 500;
+  font-family: var(--font-serif);
+  font-weight: 400; /* Serif headings are usually lighter weight like on live site */
   margin-top: 0;
   line-height: 1.25;
-  color: rgb(48, 48, 48);
+  color: var(--color-text);
 }
 
 p {
   margin-top: 0;
-  margin-bottom: 1rem;
-    font-family: var(--font-sans);
-  font-weight: 500;
-  margin-top: 0;
-  line-height: 1.25;
-  color: rgb(48, 48, 48);
+  margin-bottom: 1.25rem;
+  font-family: var(--font-family);
+  line-height: var(--body-line-height);
+  color: var(--color-text);
 }
 
 /* ── Layout wrappers for App ── */
