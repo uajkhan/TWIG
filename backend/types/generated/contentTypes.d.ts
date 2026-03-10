@@ -453,6 +453,7 @@ export interface ApiBoardMemberBoardMember extends Struct.CollectionTypeSchema {
     > &
       Schema.Attribute.Private;
     name: Schema.Attribute.String & Schema.Attribute.Required;
+    nameFontSize: Schema.Attribute.Decimal & Schema.Attribute.DefaultTo<1.1>;
     order: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
     photo: Schema.Attribute.Media<'images'>;
     photoSize: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<120>;

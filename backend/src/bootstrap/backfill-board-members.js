@@ -22,6 +22,9 @@ async function backfillBoardMembers(strapi) {
     if (member.roleColor === null || member.roleColor === undefined || member.roleColor === '') {
       updates.roleColor = '#0A4D4E';
     }
+    if (member.nameFontSize === null || member.nameFontSize === undefined) {
+      updates.nameFontSize = 1.1;
+    }
 
     if (Object.keys(updates).length > 0) {
       console.log(`Updating member ${member.name} (ID: ${member.id}) with defaults.`);

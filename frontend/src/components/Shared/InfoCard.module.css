@@ -21,7 +21,7 @@
   font-family: var(--font-sans);
   color: var(--member-role-color, var(--title-color, var(--color-java-dark)));
   margin-top: 0;
-  margin-bottom: var(--space-s);
+  margin-bottom: 0;
   font-size: var(--member-role-size, 1.75rem); 
   font-weight: 500;
   position: relative;
@@ -39,9 +39,9 @@
 
 .card p {
   color: var(--color-java-dark);
-  font-size: 1rem;
+  font-size: var(--member-name-size, 1rem);
   line-height: var(--body-line-height);
-  margin: var(--space-s) 0 0;
+  margin: 0;
   position: relative;
   z-index: 2;
   text-align: left;
@@ -105,4 +105,11 @@
   text-align: center;
   display: block;
   border-bottom: none;
+}
+.bio {
+  margin-top: var(--space-s) !important;
+  font-size: 0.9rem !important;
+  line-height: 1.4 !important;
+  font-style: italic;
+  color: #666 !important;
 }

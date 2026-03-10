@@ -11,7 +11,9 @@ export default function InfoCard({
   accentColor,
   photoSize,
   roleFontSize,
+  nameFontSize,
   roleColor,
+  bio,
   className = '' 
 }) {
   const cardStyle = {
@@ -20,6 +22,7 @@ export default function InfoCard({
     ...(accentColor ? { '--accent-color': accentColor } : {}),
     ...(photoSize ? { '--member-photo-size': `${photoSize}px` } : {}),
     ...(roleFontSize ? { '--member-role-size': `${roleFontSize}rem` } : {}),
+    ...(nameFontSize ? { '--member-name-size': `${nameFontSize}rem` } : {}),
     ...(roleColor ? { '--member-role-color': roleColor } : {}),
   };
   const classes = `${styles.card} ${hoverImg ? styles.hasHoverImg : ''} ${className}`.trim();
@@ -34,6 +37,7 @@ export default function InfoCard({
       {title && <h3 className={styles.title}>{title}</h3>}
       {title && <div className={styles.accentBar} />}
       {body && <p>{body}</p>}
+      {bio && <p className={styles.bio}>{bio}</p>}
       {children}
     </div>
   );

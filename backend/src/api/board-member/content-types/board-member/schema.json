@@ -44,6 +44,10 @@
     "roleColor": {
       "type": "string",
       "default": "#0A4D4E"
+    },
+    "nameFontSize": {
+      "type": "decimal",
+      "default": 1.1
     }
   }
 }

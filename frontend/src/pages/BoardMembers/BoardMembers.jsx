@@ -65,6 +65,7 @@ export default function BoardMembers() {
               const dynamicStyles = {
                 '--member-photo-size': `${member.photoSize || 120}px`,
                 '--member-role-size': `${member.roleFontSize || 1.6}rem`,
+                '--member-name-size': `${member.nameFontSize || 1.1}rem`,
                 '--member-role-color': member.roleColor || 'var(--color-java-dark)'
               };
 
@@ -85,7 +86,7 @@ export default function BoardMembers() {
                   </div>
                   <p className={styles.role}>{member.role}</p>
                   <h3 className={styles.name}>{member.name}</h3>
-                  <p className={styles.bio}>{member.bio}</p>
+                  {member.bio && <p className={styles.bio}>{member.bio}</p>}
                 </article>
               );
             })}

@@ -21,7 +21,8 @@
   background: #fff;
   border-radius: 18px;
   box-shadow: var(--card-shadow);
-  padding: calc(var(--member-photo-size, 120px) / 2 + 60px) var(--space-l) var(--space-l);
+  /* Reduced bottom/side padding to match prod tighter feel */
+  padding: calc(var(--member-photo-size, 120px) / 2 + 60px) var(--space-m) var(--space-m);
   position: relative;
   text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -67,15 +68,15 @@
 }
 
 .name {
-  margin-bottom: var(--space-xs);
+  margin: 0;
   color: var(--color-button-green);
-  font-size: 1rem;
+  font-size: var(--member-name-size, 1rem);
   font-weight: 500;
 }
 
 .role {
   margin-top: var(--space-m);
-  margin-bottom: var(--space-xs);
+  margin-bottom: 0;
   color: var(--member-role-color, var(--color-java-dark));
   font-size: var(--member-role-size, 1.6rem);
   font-weight: 600;

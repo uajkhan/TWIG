@@ -148,9 +148,11 @@ export default function AboutUs() {
                 key={member.id || member.name}
                 title={member.role}
                 body={member.name}
+                bio={member.bio}
                 icon={getPhotoSrc(member)}
                 photoSize={member.photoSize}
                 roleFontSize={member.roleFontSize}
+                nameFontSize={member.nameFontSize}
                 roleColor={member.roleColor}
                 className={styles.committeeItemOverrides}
               />
