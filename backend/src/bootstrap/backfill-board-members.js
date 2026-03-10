@@ -35,4 +35,21 @@ async function backfillBoardMembers(strapi) {
   }
 }
 
-module.exports = { backfillBoardMembers };
+async function backfillPartners(strapi) {
+  const partners = await strapi.entityService.findMany('api::partner.partner', {
+    publicationState: 'preview',
+  });
+
+  console.log(`Checking ${partners.length} partners for back-fill...`);
+
+  for (const partner of partners) {
+    if (partner.logoSize === null || partner.logoSize === undefined) {
+      console.log(`Updating partner ${partner.name} (ID: ${partner.id}) with default logoSize.`);
+      await strapi.entityService.update('api::partner.partner', partner.id, {
+        data: { logoSize: 60 },
+      });
+    }
+  }
+}
+
+module.exports = { backfillBoardMembers, backfillPartners };

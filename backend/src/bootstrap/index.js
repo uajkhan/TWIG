@@ -16,11 +16,12 @@ const ALL_SEEDERS = [boardMembersSeed, eventsSeed, partnersSeed];
  * 1. Always ensures public API permissions are configured (idempotent).
  * 2. Seeds the database when the SEED env var is set to "true".
  */
-const { backfillBoardMembers } = require('./backfill-board-members');
+const { backfillBoardMembers, backfillPartners } = require('./backfill-board-members');
 
 async function bootstrap(strapi) {
   await ensurePublicPermissions(strapi);
   await backfillBoardMembers(strapi);
+  await backfillPartners(strapi);
 
   if (process.env.SEED !== 'true') return;
 

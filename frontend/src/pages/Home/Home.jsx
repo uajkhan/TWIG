@@ -21,7 +21,8 @@ export default function Home() {
       if (list.length) {
         setPartners(list.map(p => ({
           slug: p.logo?.url ? getFileUrl(p.logo.url) : p.logo,
-          label: p.name
+          label: p.name,
+          logoSize: p.logoSize
         })));
       }
     }).catch(() => {});
@@ -38,7 +39,7 @@ export default function Home() {
       title: 'Our Mission',
       body: 'To foster friendship, cultural exchange, and personal growth through social connection, support, and community engagement.',
       hoverImg: missionHover,
-      titleColor: 'var(--color-froly)', /* Also Pink on twig.uz */
+      titleColor: 'var(--color-java-dark)', /* Dark Teal */
     },
   ];
 
@@ -126,12 +127,12 @@ export default function Home() {
       <section className={styles.partnersSection}>
         <div className="container">
           <PartnerGrid partners={partners.length ? partners : [
-            { slug: 'hyatt-logo', label: 'Hyatt' },
-            { slug: 'radisson', label: 'Radisson' },
-            { slug: 'wyndam-removebg-preview', label: 'Wyndham' },
-            { slug: 'rmada', label: 'Ramada' },
-            { slug: 'swiss', label: 'swiss' },
-            { slug: 'output-onlinepngtools', label: 'Partner' },
+            { slug: 'hyatt-logo', label: 'Hyatt', logoSize: 50 },
+            { slug: 'radisson', label: 'Radisson', logoSize: 40 },
+            { slug: 'wyndam-removebg-preview', label: 'Wyndham', logoSize: 130 },
+            { slug: 'rmada', label: 'Ramada', logoSize: 75 },
+            { slug: 'swiss', label: 'swiss', logoSize: 70 },
+            { slug: 'output-onlinepngtools', label: 'Partner', logoSize: 85 },
           ]} />
         </div>
       </section>

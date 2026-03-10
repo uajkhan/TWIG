@@ -6,7 +6,7 @@ export default function PartnerGrid({ partners }) {
 
   return (
     <div className={styles.partnersGrid}>
-      {partners.map(({ slug, label, height }) => {
+      {partners.map(({ slug, label, logoSize }) => {
         const isStrapUrl = slug && (slug.startsWith('http') || slug.startsWith('/uploads'));
 
         return (
@@ -15,7 +15,7 @@ export default function PartnerGrid({ partners }) {
               <img
                 src={slug}
                 alt={`${label} logo`}
-                style={height ? { height: `${height}px`, width: 'auto' } : { maxHeight: '60px', width: 'auto' }}
+                style={logoSize ? { height: `${logoSize}px`, width: 'auto' } : { maxHeight: '60px', width: 'auto' }}
                 loading="lazy"
                 decoding="async"
               />
@@ -34,9 +34,9 @@ export default function PartnerGrid({ partners }) {
                   srcSet={`/optimized/partners/${slug}/${slug}-80.png 80w, /optimized/partners/${slug}/${slug}-160.png 160w, /optimized/partners/${slug}/${slug}-320.png 320w`}
                   sizes="(max-width: 480px) 120px, 160px"
                   alt={`${label} logo`}
-                  style={height ? { height: `${height}px`, width: 'auto' } : undefined}
-                  width={!height ? '160' : undefined}
-                  height={!height ? '48' : undefined}
+                  style={logoSize ? { height: `${logoSize}px`, width: 'auto' } : undefined}
+                  width={!logoSize ? '160' : undefined}
+                  height={!logoSize ? '48' : undefined}
                   loading="lazy"
                   decoding="async"
                 />

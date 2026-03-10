@@ -15,7 +15,8 @@ export default function OurPartners() {
       if (list.length) {
         setPartners(list.map(p => ({
           slug: p.logo?.url ? getFileUrl(p.logo.url) : p.logo,
-          label: p.name
+          label: p.name,
+          logoSize: p.logoSize
         })));
       }
     }).catch(() => {});
@@ -65,12 +66,12 @@ export default function OurPartners() {
       <section className={styles.partnersSection}>
         <div className="container" style={{ paddingBottom: '100px' }}>
           <PartnerGrid partners={partners.length ? partners : [
-            { slug: 'hyatt-logo', label: 'Hyatt', height: 50 },
-            { slug: 'radisson', label: 'Radisson', height: 40 },
-            { slug: 'wyndam-removebg-preview', label: 'Wyndham', height: 130 },
-            { slug: 'rmada', label: 'Ramada', height: 75 },
-            { slug: 'output-onlinepngtools', label: 'Partner', height: 85 },
-            { slug: 'swiss', label: 'swiss', height: 70 },
+            { slug: 'hyatt-logo', label: 'Hyatt', logoSize: 50 },
+            { slug: 'radisson', label: 'Radisson', logoSize: 40 },
+            { slug: 'wyndam-removebg-preview', label: 'Wyndham', logoSize: 130 },
+            { slug: 'rmada', label: 'Ramada', logoSize: 75 },
+            { slug: 'swiss', label: 'swiss', logoSize: 70 },
+            { slug: 'output-onlinepngtools', label: 'Partner', logoSize: 85 },
           ]} />
         </div>
       </section>
