@@ -18,6 +18,7 @@ COPY . .
 
 # Build admin and API
 ENV NODE_ENV=production
+ENV NODE_OPTIONS=--max-old-space-size=4096
 RUN npm run build
 
 EXPOSE 1337
